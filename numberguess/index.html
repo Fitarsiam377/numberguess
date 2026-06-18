@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Number Guessing Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-wrapper">
+        <!-- Box 1 -->
+        <div class="box box1">
+            <h2>🎮 PLAYER 1</h2>
+            <p>Enter your name</p>
+            <div class="input-group">
+                <input class="input1" type="text" placeholder="Your name...">
+                <button class="btn btn1">▶ START</button>
+            </div>
+            <p class="pera pera1 hidden"></p>
+        </div>
+
+        <!-- Box 2 -->
+        <div class="box box2 hidden">
+            <h2 class="heading2">Welcome to Our Game</h2>
+            <p>Pick a number (1-10)</p>
+            <div class="input-group">
+                <input class="inputNumber2" type="number" min="1" max="10" placeholder="1-10">
+                <button class="btn btn2">✅ SET</button>
+            </div>
+            <p class="pera pera2"></p>
+        </div>
+
+        <!-- Box 3 -->
+        <div class="box box3 hidden">
+            <h2 class="heading3">🎯 PLAYER 2</h2>
+            <p>Enter your name</p>
+            <div class="input-group">
+                <input class="inputText3" type="text" placeholder="Your name...">
+                <button class="btn btn3">▶ JOIN</button>
+            </div>
+            <p class="pera pera3 hidden"></p>
+        </div>
+
+        <!-- Box 4 -->
+        <div class="box box4 hidden">
+            <h2 class="heading4">Match the number and win</h2>
+            <p>Guess Player 1's number (1-10)</p>
+            <div class="input-group">
+                <input class="inputNumber4" type="number" min="1" max="10" placeholder="1-10">
+                <button class="btn btn4">🔮 GUESS</button>
+            </div>
+            <p class="pera pera4"></p>
+            <p class="small-note">💡 Type "brazil" in any name for special mode</p>
+        </div>
+
+        <!-- Box 5 -->
+        <div class="box box5 hidden">
+            <img class="winner-image" src="neymar.jpg" alt="Winner">
+            <div class="winner-text">🏆 Champion</div>
+        </div>
+
+        <!-- Box 6 -->
+        <div class="box box6 hidden">
+            <div class="box6Text">🇧🇷 7UP</div>
+            <p style="color: #ffd700; font-size: 16px; margin-top: 12px;">✨ Special Mode</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
